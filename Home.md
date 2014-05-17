@@ -1,6 +1,7 @@
 #Configuration
-Q: I want to add a general config for every repository like http.sslVerify = false?
-A: Add your config to config.php
+Q: I want to add a general config for every repository like http.sslVerify = false?  
+A: Add your config to config.php  
+(A: Or use [Codiad-Terminal](https://github.com/Fluidbyte/Codiad-Terminal) to edit your git config)
 
 #Problems
 Q: Why does I always get the response "Failed to change permissions of shell.sh"?  
