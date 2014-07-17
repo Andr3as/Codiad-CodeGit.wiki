@@ -1,3 +1,12 @@
+#Use SSH Keys For Authentication
+1. `sudo -Hu apache ssh-keygen -t rsa`  
+i. You may have to change `apache` with your webserver user
+2. `sudo cat /var/www/.ssh/id_rsa.pub`
+3. Add your key to [Github](https://github.com/settings/ssh)
+4. Test your connection: `sudo -Hu apache ssh -T git@github.com`
+5. Use it...  
+(For more details: Check [Github Help](https://help.github.com/articles/generating-ssh-keys) and [this](https://gist.github.com/nichtich/5290675#generate-a-deploy-key-for-apache-user))
+
 #Configuration
 Q: I want to add a general config for every repository like http.sslVerify = false?  
 A: Add your config to config.php  
