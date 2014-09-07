@@ -2,16 +2,19 @@ I run a FreeBSD box. Needless to say I ran into a few issues getting this to wor
 ****
 ###FreeBSD 9.2
 
-Fix the **"Git: not found"** error.
+Fix for Git not found error. Tell PHP where it is located.
 Add this line to config.php in CodeGit
 
     putenv("PATH=" .$_ENV["PATH"]. ':/usr/local/bin');
 
+
+Fix for Git commands not working. Give Shell.sh a proper location for an installed shell.
 edit the shebang line in shell.sh
 
     #!/bin/sh
 
-edit the expect executable path shell.sh
+Fix for Git Commit/Push/Pull commands not working as intended.
+edit the expect executable path in shell.sh. 
     
     /usr/local/bin/expect
 
