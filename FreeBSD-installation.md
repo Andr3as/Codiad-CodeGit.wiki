@@ -7,8 +7,13 @@ Add this line to config.php in CodeGit
 
     putenv("PATH=" .$_ENV["PATH"]. ':/usr/local/bin');
 
-change the shell in shell.sh to /bin/sh. The standard location for bash in FreeBSD is /usr/local/bin/bash
-change the location for expect from /usr/bin/expect to /usr/local/bin/expect
+edit the shebang line in shell.sh
+
+    #!/bin/sh
+
+edit the expect executable path shell.sh
+    
+    /usr/local/bin/expect
 
 The other major hurdle in FreeBSD is the apache user 'www' has no home directory or no login shell. This needed to be changed to /bin/sh login shell (so 'www' user can execute shell.sh
 ) and a home directory of your choice so you can generate a rsa key to use with github if you want to clone/push/pull. Of course permissions need to be appropriate for 'www' user.
