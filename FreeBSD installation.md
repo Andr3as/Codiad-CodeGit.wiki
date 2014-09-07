@@ -18,13 +18,20 @@ edit the expect executable path in shell.sh.
     
     /usr/local/bin/expect
 
-The other major hurdle in FreeBSD is the apache user **'www'** has no home directory or login shell. This needs to be changed for for **'www'** user to run shell.sh which executes the git commands.
+The other major hurdle in FreeBSD is the apache user **'www'** has no home directory or login shell. This needs to be changed for **'www'** user to run shell.sh which executes the git commands.
+
+change the login shell
 
     $ chsh www -s /bin/sh
+create a home directory to hold the ssh keys
+
     $ mkdir /home/www
+change the home directory
+
     $ pw user mod www -d /home/www
+Change ownership
+
     $ chown www:www /home/www
-    $ chmod 600 /home/www
 
 Then create a rsa key in /home/www/.ssh for **'www'** user access to github using push/pull. Don't forget to add the public key to github and test that you have ssh access using
 
