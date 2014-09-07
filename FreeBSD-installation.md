@@ -1,6 +1,6 @@
 ###FreeBSD 9.2
 
-**These are the changes I needed to make to 
+**These are the changes I needed to make to get Codiad-CodeGit to work. This is by **NO means** an end all guide. It is intended to help ease the frustration. Further system tweaks may be needed, But this is a good start.
  
 Fix for Git not found error. Tell PHP where it is located.
 Add this line to config.php in CodeGit
