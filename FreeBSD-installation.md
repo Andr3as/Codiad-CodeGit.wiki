@@ -2,7 +2,7 @@ I run a FreeBSD box. Needless to say I ran into a few issues getting this to wor
 ****
 ###FreeBSD 9.2
 
-Add this line to config.php in CodeGit. Tells PHP where to find Git, fixes the **Git: not found** error.
+Add this line to config.php in CodeGit. Tells PHP where to find Git, fixes the **Git:not found** error.
 
     putenv("PATH=" .$_ENV["PATH"]. ':/usr/local/bin');
 
