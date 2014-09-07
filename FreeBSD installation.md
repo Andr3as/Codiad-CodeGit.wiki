@@ -29,6 +29,7 @@ The other major hurdle in FreeBSD is the apache user 'www' has no home directory
 Then create a rsa key in /home/www/.ssh for 'www' user access to github using push/pull. Don't forget to add the public key to github and test that you have ssh access using
 
 In a shell as user 'www' run the following cmd
-    $ 
+    
+    $ ssh -T git@github.com 
 
     
