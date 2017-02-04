@@ -18,4 +18,4 @@ A: expect.sh has to be executable. The script tries to make it executable if it 
 
 Q: What does "Please install shell program!" mean?  
 A: To handle authentication processes CodeGit depends either on [Expect (Shell)](http://expect.sourceforge.net/) 
-or [PExcept (Python)](https://github.com/pexpect/pexpect). Check if one of them is installed and if the config in `config.php` is correct.
+or [Pexpect (Python)](https://github.com/pexpect/pexpect). Check if one of them is installed and if the config in `config.php` is correct.
