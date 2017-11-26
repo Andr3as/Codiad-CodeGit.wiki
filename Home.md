@@ -1,4 +1,4 @@
-#Use SSH Keys For Authentication
+# Use SSH Keys For Authentication
 1. `sudo -Hu apache ssh-keygen -t rsa`  
 i. You may have to change `apache` with your webserver user
 2. `sudo cat /var/www/.ssh/id_rsa.pub`
@@ -7,12 +7,12 @@ i. You may have to change `apache` with your webserver user
 5. Use it...  
 (For more details: Check [Github Help](https://help.github.com/articles/generating-ssh-keys) and [this](https://gist.github.com/nichtich/5290675#generate-a-deploy-key-for-apache-user))
 
-#Configuration
+# Configuration
 Q: I want to add a general config for every repository like http.sslVerify = false?  
 A: Add your config to config.php  
 (A: Or use [Codiad-Terminal](https://github.com/Fluidbyte/Codiad-Terminal) to edit your git config)
 
-#Problems
+# Problems
 Q: Why does I always get the response "Failed to change permissions of shell program"?  
 A: expect.sh has to be executable. The script tries to make it executable if it is not. But if it fails, you have to do this.
 
